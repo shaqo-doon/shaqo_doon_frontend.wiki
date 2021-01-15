@@ -9,3 +9,4 @@
   click on company tile -- show jobs per company
 
 * click on jobs -- show all jobs  
+* click on DETALII -- open original job description in a different tab
